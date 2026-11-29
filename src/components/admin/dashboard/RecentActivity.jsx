@@ -99,7 +99,7 @@ export default function RecentActivity() {
         </div>
       </CardHeader>
       <CardContent className="p-0">
-        <ScrollArea className="h-[340px]">
+        <ScrollArea className="h-85">
           <div className="divide-y divide-slate-50">
             {activities.map((item) => {
               const Icon = item.icon
