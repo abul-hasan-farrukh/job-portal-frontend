@@ -202,12 +202,12 @@ export default function CompanyTable({
                         className="h-10 w-10 rounded-xl object-cover border border-slate-200 shrink-0"
                       />
                     ) : (
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-slate-100 to-slate-200 text-slate-500">
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-linear-to-br from-slate-100 to-slate-200 text-slate-500">
                         <Building2 className="h-5 w-5" />
                       </div>
                     )}
                     <div className="min-w-0">
-                      <p className="text-sm font-semibold text-slate-900 leading-tight truncate max-w-[180px]">
+                      <p className="text-sm font-semibold text-slate-900 leading-tight truncate max-w-45">
                         {company.name}
                       </p>
                       <div className="flex items-center gap-1 mt-0.5">
@@ -216,14 +216,14 @@ export default function CompanyTable({
                             href={company.website}
                             target="_blank"
                             rel="noreferrer"
-                            className="flex items-center gap-0.5 text-xs text-blue-500 hover:text-brand truncate max-w-[140px]"
+                            className="flex items-center gap-0.5 text-xs text-blue-500 hover:text-brand truncate max-w-35"
                             onClick={(e) => e.stopPropagation()}
                           >
                             <Globe className="h-3 w-3 shrink-0" />
                             {company.website.replace(/^https?:\/\//, "")}
                           </a>
                         ) : (
-                          <p className="text-xs text-slate-400 truncate max-w-[140px]">
+                          <p className="text-xs text-slate-400 truncate max-w-35">
                             {company.tagline || company.slug || "—"}
                           </p>
                         )}
