@@ -85,7 +85,7 @@ export default function RecentUsers() {
               >
                 <Avatar className="h-9 w-9 shrink-0">
                   <AvatarFallback
-                    className={`bg-gradient-to-br ${user.avatarColor} text-white text-xs font-bold`}
+                    className={`bg-linear-to-br ${user.avatarColor} text-white text-xs font-bold`}
                   >
                     {initials}
                   </AvatarFallback>
