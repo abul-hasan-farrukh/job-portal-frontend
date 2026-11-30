@@ -55,7 +55,7 @@ export default function StatsCard({
           </div>
           <div
             className={cn(
-              "flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br shadow-lg",
+              "flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-linear-to-br shadow-lg",
               colors.bg,
               colors.shadow
             )}
