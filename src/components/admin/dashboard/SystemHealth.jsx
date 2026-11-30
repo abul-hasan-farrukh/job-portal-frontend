@@ -90,7 +90,7 @@ export default function SystemHealth() {
           </div>
           <div className="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
             <div
-              className="h-full bg-gradient-to-r from-emerald-400 to-emerald-500 rounded-full"
+              className="h-full bg-linear-to-r from-emerald-400 to-emerald-500 rounded-full"
               style={{ width: "99.73%" }}
             />
           </div>
