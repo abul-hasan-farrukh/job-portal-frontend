@@ -89,7 +89,7 @@ export default function JobTable({ jobs }) {
                     <p className="text-sm font-semibold text-slate-900 leading-tight">{job.title}</p>
                     <div className="flex items-center gap-1 mt-0.5">
                       <MapPin className="h-3 w-3 text-slate-400 shrink-0" />
-                      <p className="text-xs text-slate-400 truncate max-w-[160px]">{job.location}</p>
+                      <p className="text-xs text-slate-400 truncate max-w-40">{job.location}</p>
                     </div>
                   </div>
                 </TableCell>
