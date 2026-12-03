@@ -23,13 +23,13 @@ export default function AdminHeader({ onMenuClick }) {
   const initials = `${firstName[0] || "A"}${lastName[0] || ""}`.toUpperCase()
 
   return (
-    <header className="sticky top-0 z-40 flex h-[72px] shrink-0 items-center gap-3 border-b border-slate-200/80 bg-white/95 px-4 shadow-[0_2px_12px_rgba(15,23,42,0.03)] backdrop-blur-xl sm:px-5 lg:px-7">
+    <header className="sticky top-0 z-40 flex h-18 shrink-0 items-center gap-3 border-b border-slate-200/80 bg-white/95 px-4 shadow-[0_2px_12px_rgba(15,23,42,0.03)] backdrop-blur-xl sm:px-5 lg:px-7">
       <Button type="button" variant="ghost" size="icon" aria-label="Open navigation menu" onClick={onMenuClick}
         className="h-10 w-10 shrink-0 rounded-xl text-slate-600 hover:bg-slate-100 hover:text-slate-950 lg:hidden">
         <Menu className="h-5 w-5" />
       </Button>
 
-      <div className="hidden w-full max-w-[480px] flex-1 md:block">
+      <div className="hidden w-full max-w-120 flex-1 md:block">
         <div className="group relative">
           <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400 transition-colors group-focus-within:text-brand" />
           <Input type="search" placeholder="Search users, jobs, companies..." aria-label="Search users, jobs, and companies"
@@ -50,7 +50,7 @@ export default function AdminHeader({ onMenuClick }) {
           <DropdownMenuTrigger asChild>
             <Button type="button" variant="ghost" className="h-auto gap-2 rounded-xl border border-transparent px-2 py-1.5 text-left transition-all hover:border-slate-200 hover:bg-slate-50 sm:gap-3 sm:px-2.5">
               <Avatar className="h-9 w-9 border border-rose-100 shadow-sm">
-                <AvatarFallback className="bg-gradient-to-br from-rose-500 to-red-600 text-xs font-bold text-white">{initials}</AvatarFallback>
+                <AvatarFallback className="bg-linear-to-br from-rose-500 to-red-600 text-xs font-bold text-white">{initials}</AvatarFallback>
               </Avatar>
               <div className="hidden min-w-0 md:block">
                 <p className="max-w-[150px] truncate text-[13px] font-semibold leading-tight text-slate-900">{fullName}</p>
