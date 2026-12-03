@@ -53,7 +53,7 @@ export default function AdminHeader({ onMenuClick }) {
                 <AvatarFallback className="bg-linear-to-br from-rose-500 to-red-600 text-xs font-bold text-white">{initials}</AvatarFallback>
               </Avatar>
               <div className="hidden min-w-0 md:block">
-                <p className="max-w-[150px] truncate text-[13px] font-semibold leading-tight text-slate-900">{fullName}</p>
+                <p className="max-w-37.5 truncate text-[13px] font-semibold leading-tight text-slate-900">{fullName}</p>
                 <p className="mt-1 flex items-center gap-1 text-[10px] font-medium text-slate-500">
                   <ShieldCheck className="h-3 w-3 text-rose-500" /> Administrator
                 </p>
