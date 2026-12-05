@@ -69,7 +69,7 @@ export default function AdminSidebar({ collapsed, setCollapsed, mobileMenuOpen, 
                   className={({ isActive }) => cn(
                     "group relative flex min-h-10 items-center rounded-xl text-[13px] font-medium transition-all duration-200",
                     collapsed ? "justify-center px-0" : "gap-3 px-3",
-                    isActive ? "bg-brand text-white shadow-md shadow-brand/20" : "text-slate-400 hover:bg-white/[0.06] hover:text-white"
+                    isActive ? "bg-brand text-white shadow-md shadow-brand/20" : "text-slate-400 hover:bg-white/6 hover:text-white"
                   )}>
                   {({ isActive }) => <>
                     <Icon className={cn("h-[18px] w-[18px] shrink-0 transition-colors", isActive ? "text-white" : "text-slate-500 group-hover:text-slate-200")} />
