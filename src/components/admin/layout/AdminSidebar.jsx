@@ -50,7 +50,7 @@ export default function AdminSidebar({ collapsed, setCollapsed, mobileMenuOpen, 
       <Button type="button" variant="ghost" size="icon"
         aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
         onClick={() => setCollapsed(!collapsed)}
-        className="absolute -right-3 top-[84px] z-20 hidden h-7 w-7 rounded-full border border-slate-700 bg-slate-900 text-slate-300 shadow-lg hover:border-brand/60 hover:bg-brand hover:text-white lg:flex">
+        className="absolute -right-3 top-21 z-20 hidden h-7 w-7 rounded-full border border-slate-700 bg-slate-900 text-slate-300 shadow-lg hover:border-brand/60 hover:bg-brand hover:text-white lg:flex">
         {collapsed ? <ChevronRight className="h-3.5 w-3.5" /> : <ChevronLeft className="h-3.5 w-3.5" />}
       </Button>
 
