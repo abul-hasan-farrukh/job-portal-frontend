@@ -35,7 +35,7 @@ export default function AdminSidebar({ collapsed, setCollapsed, mobileMenuOpen, 
       "fixed inset-y-0 left-0 lg:relative lg:inset-auto lg:z-auto",
       mobileMenuOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"
     )}>
-      <div className="flex h-[72px] shrink-0 items-center border-b border-white/[0.07] px-4">
+      <div className="flex h-18 shrink-0 items-center border-b border-white/[0.07] px-4">
         <Link to="/admin/dashboard" onClick={() => setMobileMenuOpen?.(false)}
           title={collapsed ? "Aimbitious Admin Portal" : undefined}
           className={cn("flex min-w-0 items-center", collapsed ? "w-full justify-center" : "gap-3")}>
