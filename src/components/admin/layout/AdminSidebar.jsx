@@ -59,7 +59,7 @@ export default function AdminSidebar({ collapsed, setCollapsed, mobileMenuOpen, 
           {navigation.map(section => <section key={section.title}>
             {!collapsed
               ? <h2 className="mb-2.5 px-3 text-[10px] font-bold uppercase tracking-[0.18em] text-slate-500">{section.title}</h2>
-              : <div className="mb-3 border-t border-white/[0.08]" />}
+              : <div className="mb-3 border-t border-white/8" />}
             <div className="space-y-1">
               {section.items.map(item => {
                 const Icon = item.icon
