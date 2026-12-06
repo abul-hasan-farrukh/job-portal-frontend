@@ -72,7 +72,7 @@ export default function AdminSidebar({ collapsed, setCollapsed, mobileMenuOpen, 
                     isActive ? "bg-brand text-white shadow-md shadow-brand/20" : "text-slate-400 hover:bg-white/6 hover:text-white"
                   )}>
                   {({ isActive }) => <>
-                    <Icon className={cn("h-[18px] w-[18px] shrink-0 transition-colors", isActive ? "text-white" : "text-slate-500 group-hover:text-slate-200")} />
+                    <Icon className={cn("h-4.5 w-[18px] shrink-0 transition-colors", isActive ? "text-white" : "text-slate-500 group-hover:text-slate-200")} />
                     {!collapsed && <span className="truncate">{item.name}</span>}
                     {!collapsed && isActive && <span className="ml-auto h-1.5 w-1.5 rounded-full bg-white/90" />}
                   </>}
