@@ -90,7 +90,7 @@ export default function AdminSidebar({ collapsed, setCollapsed, mobileMenuOpen, 
         <p className="mt-1.5 text-[11px] leading-relaxed text-slate-500">Manage platform activity and system settings.</p>
       </div>}
 
-      <div className="shrink-0 border-t border-white/[0.08] p-3">
+      <div className="shrink-0 border-t border-white/8 p-3">
         <button type="button" onClick={handleLogout} title={collapsed ? "Sign out" : undefined}
           className={cn("flex min-h-10 items-center rounded-xl text-[13px] font-medium text-slate-400 transition-colors hover:bg-rose-500/10 hover:text-rose-300",
             collapsed ? "w-full justify-center px-0" : "w-full gap-3 px-3")}>
