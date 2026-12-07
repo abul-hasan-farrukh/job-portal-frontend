@@ -94,7 +94,7 @@ export default function AdminSidebar({ collapsed, setCollapsed, mobileMenuOpen, 
         <button type="button" onClick={handleLogout} title={collapsed ? "Sign out" : undefined}
           className={cn("flex min-h-10 items-center rounded-xl text-[13px] font-medium text-slate-400 transition-colors hover:bg-rose-500/10 hover:text-rose-300",
             collapsed ? "w-full justify-center px-0" : "w-full gap-3 px-3")}>
-          <LogOut className="h-[18px] w-[18px] shrink-0" />
+          <LogOut className="h-4.5 w-4.5 shrink-0" />
           {!collapsed && <span>Sign out</span>}
         </button>
       </div>
