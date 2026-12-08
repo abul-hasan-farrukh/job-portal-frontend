@@ -163,7 +163,7 @@ export default function UserTable({
                       <p className="text-sm font-semibold text-slate-900 leading-tight">
                         {user.fullName || "—"}
                       </p>
-                      <p className="text-xs text-slate-400 truncate max-w-[200px]">{user.email}</p>
+                      <p className="text-xs text-slate-400 truncate max-w-50">{user.email}</p>
                     </div>
                   </div>
                 </TableCell>
