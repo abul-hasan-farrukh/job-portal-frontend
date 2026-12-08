@@ -154,7 +154,7 @@ export default function UserTable({
                     <Avatar className="h-9 w-9 shrink-0">
                       {user.profileImage && <AvatarImage src={user.profileImage} alt={user.fullName} />}
                       <AvatarFallback
-                        className={`bg-gradient-to-br ${avatarColor} text-white text-xs font-bold`}
+                        className={`bg-linear-to-br ${avatarColor} text-white text-xs font-bold`}
                       >
                         {initials}
                       </AvatarFallback>
