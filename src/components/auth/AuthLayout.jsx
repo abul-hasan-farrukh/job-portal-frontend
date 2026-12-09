@@ -230,7 +230,7 @@ export default function AuthLayout({
         {/* Form area */}
         <div className="flex flex-1 items-center justify-center px-5 py-8 sm:px-10 lg:px-12 xl:px-16">
 
-          <div className="w-full max-w-[430px]">
+          <div className="w-full max-w-107.5">
 
             {/* Mobile-only introductory section */}
             <div className="mb-7 lg:hidden">
