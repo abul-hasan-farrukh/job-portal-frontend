@@ -100,7 +100,7 @@ export default function AuthLayout({
           </p>
 
           {/* Career dashboard preview */}
-          <div className="mt-8 max-w-lg rounded-2xl border border-white/15 bg-white/[0.06] p-5 shadow-xl backdrop-blur-sm">
+          <div className="mt-8 max-w-lg rounded-2xl border border-white/15 bg-white/6 p-5 shadow-xl backdrop-blur-sm">
 
             <div className="mb-5 flex items-center justify-between gap-3">
               <div>
@@ -209,7 +209,7 @@ export default function AuthLayout({
             <img
               src="/aimbitious-logo.png"
               alt="Aimbitious"
-              className="h-10 w-auto max-w-[180px] object-contain"
+              className="h-10 w-auto max-w-45 object-contain"
             />
           </Link>
 
