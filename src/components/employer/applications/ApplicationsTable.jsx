@@ -159,7 +159,7 @@ export default function ApplicationsTable({
 
                 {/* Job */}
                 <TableCell>
-                  <p className="text-sm text-slate-700 font-medium truncate max-w-[200px]">{jobTitle}</p>
+                  <p className="text-sm text-slate-700 font-medium truncate max-w-50">{jobTitle}</p>
                   {app.job?.city && (
                     <p className="text-xs text-slate-400">{[app.job.city, app.job.country].filter(Boolean).join(", ")}</p>
                   )}
