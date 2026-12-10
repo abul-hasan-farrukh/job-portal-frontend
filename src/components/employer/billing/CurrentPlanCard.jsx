@@ -24,7 +24,7 @@ export default function CurrentPlanCard({ plan }) {
   const currentStatus = statusConfig[status] || statusConfig.active
 
   return (
-    <Card className="border-2 border-blue-100 bg-gradient-to-br from-blue-50 to-white">
+    <Card className="border-2 border-blue-100 bg-linear-to-br from-blue-50 to-white">
       <CardHeader>
         <div className="flex items-start justify-between">
           <div className="flex items-center gap-3">
