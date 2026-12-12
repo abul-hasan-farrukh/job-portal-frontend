@@ -25,7 +25,7 @@ export default function PlanCard({
     )}>
       {popular && (
         <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-          <Badge className="bg-gradient-to-r bg-brand text-white px-4 py-1 shadow-lg">
+          <Badge className="bg-linear-to-r bg-brand text-white px-4 py-1 shadow-lg">
             <Sparkles className="mr-1 h-3 w-3" />
             Most Popular
           </Badge>
@@ -64,7 +64,7 @@ export default function PlanCard({
         <ul className="space-y-3 mb-8">
           {features.map((feature, index) => (
             <li key={index} className="flex items-start gap-3">
-              <Check className="h-5 w-5 text-brand flex-shrink-0 mt-0.5" />
+              <Check className="h-5 w-5 text-brand shrink-0 mt-0.5" />
               <span className="text-sm text-slate-700">{feature}</span>
             </li>
           ))}
