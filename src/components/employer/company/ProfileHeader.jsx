@@ -41,7 +41,7 @@ export default function ProfileHeader({ company }) {
               className="h-20 w-20 rounded-xl object-cover border-4 border-white shadow-md shrink-0"
             />
           ) : (
-            <div className="flex h-20 w-20 items-center justify-center rounded-xl bg-white border-4 border-white shadow-md bg-gradient-to-br from-slate-100 to-slate-200 shrink-0">
+            <div className="flex h-20 w-20 items-center justify-center rounded-xl bg-white border-4 border-white shadow-md bg-linear-to-br from-slate-100 to-slate-200 shrink-0">
               <Building2 className="h-9 w-9 text-slate-400" />
             </div>
           )}
