@@ -793,7 +793,7 @@ export default function JobForm({ initialJob = null, isEdit = false }) {
           </div>
 
           {/* Tips */}
-          <div className="rounded-xl border border-slate-200 bg-gradient-to-br from-blue-50 to-indigo-50 p-5 space-y-2">
+          <div className="rounded-xl border border-slate-200 bg-linear-to-br from-blue-50 to-indigo-50 p-5 space-y-2">
             <h3 className="text-xs font-semibold text-blue-800 uppercase tracking-wide">Pro Tips</h3>
             <ul className="space-y-1.5 text-xs text-blue-700">
               <li>• Include salary range to get 30% more applicants</li>
