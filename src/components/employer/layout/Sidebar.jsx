@@ -75,7 +75,7 @@ export default function Sidebar({
       {/* Brand */}
       <div
         className={cn(
-          "flex h-[76px] shrink-0 items-center border-b border-white/[0.07]",
+          "flex h-19 shrink-0 items-center border-b border-white/[0.07]",
           collapsed ? "justify-center px-3" : "justify-start px-5"
         )}
       >
