@@ -92,7 +92,7 @@ export default function Sidebar({
             alt="Aimbitious"
             className={cn(
               "shrink-0 object-contain object-left transition-all duration-300",
-              collapsed ? "h-9 w-9 object-center" : "h-10 w-[132px]"
+              collapsed ? "h-9 w-9 object-center" : "h-10 w-33px"
             )}
           />
           {!collapsed && (
