@@ -111,7 +111,7 @@ export default function Sidebar({
         size="icon"
         aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
         onClick={() => setCollapsed(!collapsed)}
-        className="absolute -right-3 top-22 z-[60] hidden h-7 w-7 rounded-full border border-slate-700 bg-[#172235] text-slate-400 shadow-lg transition-all hover:border-blue-400/50 hover:bg-blue-600 hover:text-white lg:flex"
+        className="absolute -right-3 top-22 z-60 hidden h-7 w-7 rounded-full border border-slate-700 bg-[#172235] text-slate-400 shadow-lg transition-all hover:border-blue-400/50 hover:bg-blue-600 hover:text-white lg:flex"
       >
         {collapsed ? (
           <ChevronRight className="h-3.5 w-3.5" />
