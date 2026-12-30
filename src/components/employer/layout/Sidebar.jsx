@@ -160,7 +160,7 @@ export default function Sidebar({
                             ? "justify-center px-0"
                             : "gap-3 px-3.5",
                           isActive
-                            ? "bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-lg shadow-blue-950/40"
+                            ? "bg-linear-to-r from-blue-600 to-indigo-600 text-white shadow-lg shadow-blue-950/40"
                             : "text-slate-400 hover:bg-white/[0.06] hover:text-slate-100"
                         )
                       }
