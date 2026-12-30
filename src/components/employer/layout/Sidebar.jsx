@@ -136,7 +136,7 @@ export default function Sidebar({
                   {section.title}
                 </h2>
               ) : (
-                <div className="mb-3 mx-2 border-t border-white/[0.08]" />
+                <div className="mb-3 mx-2 border-t border-white/8" />
               )}
 
               <div className="space-y-1">
