@@ -169,7 +169,7 @@ export default function Sidebar({
                         <>
                           <Icon
                             className={cn(
-                              "h-[18px] w-[18px] shrink-0 transition-transform duration-200",
+                              "h-4.5 w-4.5 shrink-0 transition-transform duration-200",
                               !isActive && "group-hover:scale-110"
                             )}
                           />
