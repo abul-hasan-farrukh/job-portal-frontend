@@ -207,7 +207,7 @@ export default function Sidebar({
             collapsed ? "w-11 justify-center" : "w-full gap-3 px-3.5"
           )}
         >
-          <LogOut className="h-4.5 w-[18px] shrink-0 transition-transform duration-200 group-hover:-translate-x-0.5" />
+          <LogOut className="h-4.5 w-4.5 shrink-0 transition-transform duration-200 group-hover:-translate-x-0.5" />
           {!collapsed && <span>Logout</span>}
         </button>
       </div>
